@@ -150,6 +150,51 @@ while(again.ToLower() == "a" )
     Console.WriteLine($"Pozice všech minimálních hodnot: {minPositions}");
     Console.WriteLine("==================================");
 
+    // Rozšíření: převod maxima z desítkové do dvojkové (binární) soustavy
+    // Postup je čistě matematický: postupné celočíselné dělení dvěma a sbírání zbytků po dělení
+    // (nepoužíváme hotovou metodu typu Convert.ToString(max, 2))
+    Console.WriteLine();
+    Console.WriteLine("==================================");
+    Console.WriteLine($"Převod maxima ({max}) do binární soustavy:");
+
+    if (max < 0)
+    {
+        // Záporná čísla se tímto postupem nepřevádějí
+        Console.WriteLine("Záporné číslo tímto postupem nepřevádíme.");
+    }
+    else if (max == 0)
+    {
+        // Okrajový případ - nula má ve dvojkové soustavě zápis 0
+        Console.WriteLine("Binární zápis: 0");
+    }
+    else
+    {
+        // Pomocná proměnná, abychom nezničili původní hodnotu v proměnné "max"
+        int value = max;
+
+        // Pole pro zbytky po dělení dvěma; 32 bitů stačí pro libovolné kladné číslo typu int
+        int[] remainders = new int[32];
+        int count = 0;              // Kolik zbytků jsme zatím nasbírali
+
+        // Dokud je co dělit, ukládáme zbytek po dělení dvěma.
+        // Zbytky vznikají ODPOSLEDU (nejnižší bit jako první), proto je později vypíšeme pozpátku.
+        while (value > 0)
+        {
+            remainders[count] = value % 2;
+            count++;
+            value = value / 2;
+        }
+
+        // Výpis zbytků ve správném pořadí - od posledního (nejvyššího) k prvnímu
+        Console.Write("Binární zápis: ");
+        for (int i = count - 1; i >= 0; i--)
+        {
+            Console.Write(remainders[i]);
+        }
+        Console.WriteLine();
+    }
+    Console.WriteLine("==================================");
+
     // Vykreslení obrazce přesýpacích hodin
     // Obrazec vykreslujeme pouze tehdy, je-li maximum alespoň 3
     if (max >= 3)

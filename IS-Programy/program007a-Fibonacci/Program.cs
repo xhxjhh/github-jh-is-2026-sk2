@@ -195,6 +195,56 @@ while(again.ToLower() == "a" )
     }
     Console.WriteLine("==================================");
 
+    // Rozšíření: Fibonacciho posloupnost - počet členů určuje nalezené maximum
+    Console.WriteLine();
+    Console.WriteLine("==================================");
+    Console.WriteLine($"Fibonacciho posloupnost (počet prvků: {max}):");
+
+    // Rozumný horní limit - přibližně od 94. členu už hodnota přeteče i datový typ ulong
+    const int maxTerms = 90;
+
+    // Pomocná proměnná, aby původní hodnota v proměnné "max" zůstala zachována
+    // (proměnnou "max" ještě používá vykreslení přesýpacích hodin níže)
+    int terms = max;
+
+    if (terms <= 0)
+    {
+        // Okrajový případ - z nekladného počtu členů posloupnost nesestavíme
+        Console.WriteLine("Pro nekladný počet členů nelze posloupnost vygenerovat.");
+    }
+    else
+    {
+        // Omezení příliš velkého počtu členů, aby nedošlo k přetečení rozsahu
+        if (terms > maxTerms)
+        {
+            Console.WriteLine($"Počet členů je příliš velký, vypíšeme pouze prvních {maxTerms} členů.");
+            terms = maxTerms;
+        }
+
+        // Posloupnost začíná členy 0 a 1
+        ulong a = 0;    // první (předchozí) člen
+        ulong b = 1;    // druhý (následující) člen
+
+        for (int i = 0; i < terms; i++)
+        {
+            // Oddělovač mezi členy píšeme před každým členem kromě prvního
+            if (i > 0)
+            {
+                Console.Write(", ");
+            }
+
+            // Výpis aktuálního členu posloupnosti
+            Console.Write(a);
+
+            // Posun na další člen - součet dvou bezprostředně předcházejících členů
+            ulong next = a + b;
+            a = b;
+            b = next;
+        }
+        Console.WriteLine();
+    }
+    Console.WriteLine("==================================");
+
     // Vykreslení obrazce přesýpacích hodin
     // Obrazec vykreslujeme pouze tehdy, je-li maximum alespoň 3
     if (max >= 3)

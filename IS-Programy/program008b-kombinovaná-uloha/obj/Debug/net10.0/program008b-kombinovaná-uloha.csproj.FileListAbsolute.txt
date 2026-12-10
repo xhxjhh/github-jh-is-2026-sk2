@@ -1,0 +1,15 @@
+C:\SKola\Informace a systémy\github-jh-is-2026-sk2\IS-Programy\program008b-kombinovaná-uloha\bin\Debug\net10.0\program008b-kombinovaná-uloha.exe
+C:\SKola\Informace a systémy\github-jh-is-2026-sk2\IS-Programy\program008b-kombinovaná-uloha\bin\Debug\net10.0\program008b-kombinovaná-uloha.deps.json
+C:\SKola\Informace a systémy\github-jh-is-2026-sk2\IS-Programy\program008b-kombinovaná-uloha\bin\Debug\net10.0\program008b-kombinovaná-uloha.runtimeconfig.json
+C:\SKola\Informace a systémy\github-jh-is-2026-sk2\IS-Programy\program008b-kombinovaná-uloha\bin\Debug\net10.0\program008b-kombinovaná-uloha.dll
+C:\SKola\Informace a systémy\github-jh-is-2026-sk2\IS-Programy\program008b-kombinovaná-uloha\bin\Debug\net10.0\program008b-kombinovaná-uloha.pdb
+C:\SKola\Informace a systémy\github-jh-is-2026-sk2\IS-Programy\program008b-kombinovaná-uloha\obj\Debug\net10.0\program008b-kombinovaná-uloha.GeneratedMSBuildEditorConfig.editorconfig
+C:\SKola\Informace a systémy\github-jh-is-2026-sk2\IS-Programy\program008b-kombinovaná-uloha\obj\Debug\net10.0\program008b-kombinovaná-uloha.AssemblyInfoInputs.cache
+C:\SKola\Informace a systémy\github-jh-is-2026-sk2\IS-Programy\program008b-kombinovaná-uloha\obj\Debug\net10.0\program008b-kombinovaná-uloha.AssemblyInfo.cs
+C:\SKola\Informace a systémy\github-jh-is-2026-sk2\IS-Programy\program008b-kombinovaná-uloha\obj\Debug\net10.0\program008b-kombinovaná-uloha.csproj.CoreCompileInputs.cache
+C:\SKola\Informace a systémy\github-jh-is-2026-sk2\IS-Programy\program008b-kombinovaná-uloha\obj\Debug\net10.0\program008b-kombinovaná-uloha.sourcelink.json
+C:\SKola\Informace a systémy\github-jh-is-2026-sk2\IS-Programy\program008b-kombinovaná-uloha\obj\Debug\net10.0\program008b-kombinovaná-uloha.dll
+C:\SKola\Informace a systémy\github-jh-is-2026-sk2\IS-Programy\program008b-kombinovaná-uloha\obj\Debug\net10.0\refint\program008b-kombinovaná-uloha.dll
+C:\SKola\Informace a systémy\github-jh-is-2026-sk2\IS-Programy\program008b-kombinovaná-uloha\obj\Debug\net10.0\program008b-kombinovaná-uloha.pdb
+C:\SKola\Informace a systémy\github-jh-is-2026-sk2\IS-Programy\program008b-kombinovaná-uloha\obj\Debug\net10.0\program008b-kombinovaná-uloha.genruntimeconfig.cache
+C:\SKola\Informace a systémy\github-jh-is-2026-sk2\IS-Programy\program008b-kombinovaná-uloha\obj\Debug\net10.0\ref\program008b-kombinovaná-uloha.dll
